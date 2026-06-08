@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<palette>
+ <active>
+  <colorrole role="BrightText">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>201</red>
+     <green>208</green>
+     <blue>255</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Highlight">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>97</red>
+     <green>104</green>
+     <blue>198</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Link">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>97</red>
+     <green>104</green>
+     <blue>198</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="LinkVisited">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>41</red>
+     <green>53</green>
+     <blue>107</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="AlternateBase">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>41</red>
+     <green>53</green>
+     <blue>107</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Accent">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>143</red>
+     <green>155</green>
+     <blue>223</blue>
+    </color>
+   </brush>
+  </colorrole>
+ </active>
+ <inactive>
+  <colorrole role="BrightText">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>201</red>
+     <green>208</green>
+     <blue>255</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Highlight">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>97</red>
+     <green>104</green>
+     <blue>198</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Link">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>97</red>
+     <green>104</green>
+     <blue>198</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="LinkVisited">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>41</red>
+     <green>53</green>
+     <blue>107</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="AlternateBase">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>41</red>
+     <green>53</green>
+     <blue>107</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Accent">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>143</red>
+     <green>155</green>
+     <blue>223</blue>
+    </color>
+   </brush>
+  </colorrole>
+ </inactive>
+ <disabled>
+  <colorrole role="BrightText">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>201</red>
+     <green>208</green>
+     <blue>255</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Link">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>97</red>
+     <green>104</green>
+     <blue>198</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="LinkVisited">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>41</red>
+     <green>53</green>
+     <blue>107</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="AlternateBase">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>41</red>
+     <green>53</green>
+     <blue>107</blue>
+    </color>
+   </brush>
+  </colorrole>
+  <colorrole role="Accent">
+   <brush brushstyle="SolidPattern">
+    <color alpha="255">
+     <red>143</red>
+     <green>155</green>
+     <blue>223</blue>
+    </color>
+   </brush>
+  </colorrole>
+ </disabled>
+</palette>

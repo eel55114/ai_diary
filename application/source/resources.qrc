@@ -1,0 +1,48 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="theme">
+        <file alias="palette">palette.xml</file>
+        <file alias="light">Bstyle.css</file>
+        <file alias="dark">Wstyle.css</file>
+    </qresource>
+    <qresource prefix="file">
+        <file alias="aid">aid_file_icon.png</file>
+        <file alias="aic">aic_file_icon.png</file>
+    </qresource>
+    <qresource prefix="logo">
+        <file alias="logo">logo.png</file>
+        <file alias="Wlogo">Wlogo.png</file>
+        <file alias="Blogo">Blogo.png</file>
+        <file alias="warning">warning.png</file>
+    </qresource>
+    <qresource prefix="menu">
+        <file alias="Wrandom_file">Wrandom_file.png</file>
+        <file alias="Wcreate_file">Wcreate_file.png</file>
+        <file alias="Wcreate_folder">Wcreate_folder.png</file>
+        <file alias="Wfold_explorer">Wfold_explorer.png</file>
+        <file alias="Wfolder">Wfolder.png</file>
+        <file alias="Wsearch">Wsearch.png</file>
+        <file alias="Wsettings">Wsettings.png</file>
+        <file alias="Brandom_file">Brandom_file.png</file>
+        <file alias="Bcreate_file">Bcreate_file.png</file>
+        <file alias="Bcreate_folder">Bcreate_folder.png</file>
+        <file alias="Bfold_explorer">Bfold_explorer.png</file>
+        <file alias="Bfolder">Bfolder.png</file>
+        <file alias="Bsearch">Bsearch.png</file>
+        <file alias="Bsettings">Bsettings.png</file>
+        <file alias="Bsolid_folder">Bsolid_folder.png</file>
+        <file alias="Wsolid_folder">Wsolid_folder.png</file>
+        <file alias="Bmenu">Bmenu.png</file>
+        <file alias="Wmenu">Wmenu.png</file>
+    </qresource>
+    <qresource prefix="player">
+        <file alias="Woutlink">Wplayer_outlink.png</file>
+        <file alias="Wplay">Wplayer_play.png</file>
+        <file alias="Wstop">Wplayer_stop.png</file>
+        <file alias="Boutlink">Bplayer_outlink.png</file>
+        <file alias="Bplay">Bplayer_play.png</file>
+        <file alias="Bstop">Bplayer_stop.png</file>
+        <file alias="Bpause">Bplayer_pause.png</file>
+        <file alias="Wpause">Wplayer_pause.png</file>
+    </qresource>
+</RCC>

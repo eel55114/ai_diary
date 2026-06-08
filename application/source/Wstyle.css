@@ -1,0 +1,138 @@
+* {
+    background-color: #191919;
+    color: white;
+}
+
+QMenu {
+    background-color: #2b2b2b;
+    border-color: #6b7085;
+    border: 2px;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+QMenu::item {
+    padding: 5px;
+    margin: 2px;
+    border-radius: 5px;
+}
+
+QMenu::item:selected:enabled {
+    padding: 5px;
+    background-color: #546189;
+}
+
+QMenu::item:disabled {
+    color: #9f9f9f;
+    padding: 5px;
+}
+
+QTextBrowser, QTextEdit {
+    font-size: 12pt;
+}
+
+QTreeView, QTextBrowser, QTextEdit, QLineEdit, QComboBox, QComboBox QAbstractItemView{
+    background-color: #2b2b2b;
+}
+
+QToolButton {
+    background-color: #00000000;
+    border-radius: 10%;
+}
+
+QToolButton:checked {
+    background-color: #546189;
+}
+
+QToolButton:hover {
+    background-color: #546189;
+}
+
+
+QPushButton {
+    background-color: #3f4043;
+    border-radius: 7px;
+    margin-right: 10px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+QPushButton:hover {
+    background-color: #546189;
+    border-color: #6b7085;
+}
+
+QSplitter::handle {
+    background-color: #3a4157;;
+    border: 0;
+}
+
+QStatusBar::item {
+    border: none;
+    padding: 0px;
+}
+
+QToolTip {
+    background-color: #3a4157;
+}
+
+QLabel[is_warn="yes"] {
+    color: rgb(247, 129, 114);
+}
+QPushButton[is_warn="yes"] {
+    background-color: #914444;
+}
+QPushButton[is_important="yes"] {
+    background-color: #2f4870;
+}
+QMenu::item[is_warn="yes"] {
+    background-color: #914444;
+}
+
+QScrollBar:vertical {
+    background-color: #2b2b2b;
+    padding: 4px;
+    width: 15px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: gray;
+    min-height: 20px;
+    border-radius: 3px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+    border: none;
+    background: none;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    height: 0;
+    background: none;
+}
+
+QComboBox {
+    border: 1px solid #2a2a2a;
+    border-radius: 4px;
+    padding: 2px 8px 2px 3px;
+}
+QComboBox::drop-down {
+    width: 16px;
+    border: none;
+}
+
+* [textRole="title"] {
+    font-size: 35px;
+}
+
+* [textRole="large"] {
+    font-size: 18px;
+}
+
+* [textRole="common"] {
+    font-size: 14px;
+}
