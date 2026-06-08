@@ -19,7 +19,7 @@
 
 # 3. 기능
 ### 3-1. 편집 페이지
-<img width="700" alt="편집 페이지" src="https://github.com/user-attachments/assets/bb4a85c3-a9d8-413a-ae71-dbaf7c830a00" />
+<img width="945" height="610" alt="편집 페이지" src="https://github.com/user-attachments/assets/59314d56-b743-408c-b3e7-af68741ca09c" />
 
 - 자동 날씨 정보 제공
     - 설정한 지역 및 일자 데이터를 기반으로 기상청 지상 기상자료 API와 동기화하여 당시의 날씨 정보를 자동으로 불러옵니다.
@@ -27,14 +27,14 @@
     - '일기 마치기' 버튼을 통해 서버에서 일기를 분석하고 일기와 어울리는 '오늘의 음악' 정보를 메타데이터에 저장합니다.
 
 ### 3-2. 열람 페이지
-<img width="700"  alt="열람 페이지" src="https://github.com/user-attachments/assets/4431a9c7-89f8-42c8-bec7-27912cecd751" />
+<img width="945" height="610" alt="열람 페이지" src="https://github.com/user-attachments/assets/b3bc57d8-ebcc-4d71-ac27-b2920b18c111" />
 
 - 음원 재생용 임베디드 플레이어
     - 추천받은 '오늘의 음악'을 QWebEngineView 위젯에서 YouTube Iframe API를 통해 표시합니다.
     - 애플리케이션 내 조작 컴포넌트를 webview의 JavaScript와 연동하여 webview에 대한 직접 조작 없이 재생 상태를 제어할 수 있습니다
 
 ### 3-3. 설정 페이지
-<img width="700"  alt="설정 페이지" src="https://github.com/user-attachments/assets/8d68dae4-3b45-493e-a3b4-c1b958d989a5" />
+<img width="945" height="610" alt="설정 페이지" src="https://github.com/user-attachments/assets/1f2e1369-4de0-4852-90ae-a94799676ded" />
 
 - 개인화된 설정
     - 지역 정보, 일기 파일 저장 위치, 테마를 변경할 수 있습니다.
@@ -42,7 +42,7 @@
     - 기본 일 3회로 제한된 분석 기능을 사용자가 직접 비용을 부담하는 API key를 사용하면 무제한 분석이 가능하도록 구현했습니다.
 
 ### 3-4. 다크 모드
-<img width="700" alt="다크 모드 페이지" src="https://github.com/user-attachments/assets/c6032e30-43cc-4cec-ad58-b0ef73dac798" />
+<img width="945" height="610" alt="다크 모드 페이지" src="https://github.com/user-attachments/assets/9102d0d7-302f-40d7-b283-ff913afc70ee" />
 
 - 동적 테마 변경
     - Qt Style Sheets를 통해 테마 스위칭 아키텍처를 설계해 실시간으로 라이트/다크 모드간 전환이 가능합니다.
@@ -135,10 +135,9 @@ erDiagram
 
 # 5. 문제와 해결
 ### 5-1. LLM 모델의 지시 이행 능력 한계와 API 이용료 문제
-본 프로젝트는 미리 정해진 키워드를 통해 음악을 추천하므로, 제시된 원문과 관련성이 높으면서 유효한 키워드만을 얻을 수 있어야 합니다. 2026년 6월 기준 최신 모델인 GPT-4o 모델은 정해진 키워드를 산출하라는 지시를 정확히 이행할 수 있습니다. GPT-3.5Turbo 모델은 유효한 키워드 2개('쓸쓸한', '여름'), 유효하지 못한 키워드 4개(‘더운’, ‘팔리지 못한’, ‘거지반’, ‘장난군’)을 산출해 지시 수행 능력이 현저하게 떨어지지만, API 이용료가 GPT-4o의 10% 수준으로 저렴합니다.
+본 프로젝트는 미리 정해진 키워드를 통해 음악을 추천하므로, 제시된 원문과 관련성이 높으면서 유효한 키워드만을 얻을 수 있어야 합니다. 2024년 6월 기준 최신 모델인 GPT-4o 모델은 정해진 키워드를 산출하라는 지시를 정확히 이행할 수 있습니다. GPT-3.5Turbo 모델은 유효한 키워드 2개('쓸쓸한', '여름'), 유효하지 못한 키워드 4개(‘더운’, ‘팔리지 못한’, ‘거지반’, ‘장난군’)을 산출해 지시 수행 능력이 현저하게 떨어지지만, API 이용료가 GPT-4o의 10% 수준으로 저렴합니다.
 
-<img width="700" alt="모델 성능 비교" src="https://github.com/user-attachments/assets/72cc0bde-6b44-405f-b44d-0111791bab20" />
-
+<img width="1288" height="672" alt="모델 성능 비교" src="https://github.com/user-attachments/assets/eda6ad8f-b645-466f-ad9b-0a0d6f191a3f" /></br>
 
 API 이용료 부담을 해결하기 위해 성능과 이용료가 차이나는 두 모델을 연쇄적으로 분석에 사용했습니다. GPT-3.5Turbo 모델을 통해 원문의 의미와 주요 어휘를 보존하여 30% 길이로 축약하고, GPT-4o 모델이 축약문을 바탕으로 키워드 추출을 수행하게 했습니다. 이러한 축약 단계를 통해 키워드 추출 시 GPT-4o 모델 단독 사용과 유사한 정확성을 얻으면서 API 이용료를 최대 42% 절약할 수 있었습니다. 한글 1,500자 기준 API 이용료는 이하와 같습니다.
 
